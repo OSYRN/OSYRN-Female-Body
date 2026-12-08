@@ -1,0 +1,25 @@
+OSYRN's Female Body — credits and license scope
+
+OSYRN's original plugin code, build scripts and own fitting parameters are
+released under the MIT license in LICENSE.
+
+BodyForge by LaisterDev was reviewed as a technical reference at commit
+43f8eff066c130315c2175e4723465a4ba2a297b. Copyright (c) 2026 BodyForge
+contributors. Its MIT notice is preserved in BodyForge-MIT.txt. This mod does
+not include BodyForge's editor, network protocol, updater or telemetry system.
+https://github.com/LaisterDev/BodyForge
+
+BepInEx and BepInExPack Valheim are separate dependencies with their own
+licenses. No loader binaries are included. Slim 0.9.4 was tested with
+BepInExPack Valheim 5.4.2360.
+https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/
+
+Valheim and its assets belong to Iron Gate and their respective rights holders.
+The Slim download includes modified native animation data in slimposture for
+use with Valheim. The MIT code license does not cover the game, its models,
+textures, rig, animation data or game captures. The source archive contains no
+game assemblies, raw exported game assets, saves or account/session data.
+The GIFs show actual game-engine renders of the mod.
+
+This is an unofficial community modification, not an Iron Gate product.
+Code and page text were developed with AI assistance.
