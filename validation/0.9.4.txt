@@ -1,0 +1,10 @@
+0.9.4 installed in Gale Slim Posture Preview; native-tested payload and install ZIP match.
+964 dense native skin checks (241 per gait), zero penetrating vertex samples.
+42 native pose comparisons passed; source metadata/non-arm invariants passed.
+Only two constant arm-distance offsets in three run clips; ten walk/idle/carrying clips unchanged from 0.9.3.
+Three transition sequences, 1389 observed frames; zero controller resets/lost blends.
+94 qualified live locomotion skin samples, no penetration; minimum lateral clearance 0.0116197765 m.
+Native equip/reach actions are excluded from locomotion clearance statistics.
+Two-handed axe: native walk/run/attack checks passed. Rag/leather holstered movement: four checks passed.
+327 protected files unchanged; 0.9.3 backed up; source ZIP verified.
+Sampled scenarios passed; no publication.
